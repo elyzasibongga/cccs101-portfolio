@@ -66,22 +66,32 @@
         <article class="card">
           <h3>Reverse Floyd's Triangle</h3>
           <p class="artifact-meta">Java | Console program | Nested loops, number patterns</p>
+                    <pre class="source-code-scroll" tabindex="0" aria-label="Scrollable Java source code for Reversed Floyd's Triangle"><code>import java.util.Scanner;
+            public class ReversedFloydsTriangle {
+                public static void main(String[] args) {
+                    Scanner input = new Scanner(System.in);
+
+                    System.out.print("Enter number of rows: ");
+                    int rows = input.nextInt();
+
+                    int number = rows * (rows + 1) / 2;
+
+                    System.out.println("\nReversed Floyd's Triangle:");
+
+                    for (int i = rows; i &gt;= 1; i--) {
+                        for (int j = 1; j &lt;= i; j++) {
+                            System.out.print(number + " ");
+                            number--;
+                        }
+                        System.out.println();
+                    }
+
+                    input.close();
+                }
+          }</code></pre>
           <p>A programming exercise that displays a reversed Floyd's Triangle pattern. It helped me understand how nested loops control rows, columns, and the sequence of displayed numbers.</p>
-        </article>
-        <article class="card">
-          <h3>Palindrome Checker</h3>
-          <p class="artifact-meta">Java | Console program | Strings, conditions</p>
-          <p>A basic program that checks whether an entered word or text reads the same forward and backward. This activity introduced me to string handling and logical comparisons.</p>
-        </article>
-        <article class="card">
-          <h3>Basic GUI Calculator</h3>
-          <p class="artifact-meta">Java / NetBeans | GUI practice | Buttons, events, arithmetic</p>
-          <p>A simple graphical calculator created as part of my Java GUI practice. Working on this activity introduced me to arranging interface components and connecting user actions to program behavior.</p>
-        </article>
-        <article class="card">
-          <h3>Checkbox GUI Practice</h3>
-          <p class="artifact-meta">Java / NetBeans | GUI practice | Components, interaction</p>
-          <p>A basic graphical interface exercise using checkboxes and other GUI components. It helped me explore how interface elements can collect choices and respond to user interaction.</p>
+          <p><strong>What I worked on:</strong> Developed a Java console program that displays a reversed Floyd's Triangle using user input and nested loops.</p>
+          <p><strong>What I learned:</strong> Improved my understanding of nested loops, arithmetic operations, decrement operators, and pattern generation in Java.</p>
         </article>
       </div>
     </section>
