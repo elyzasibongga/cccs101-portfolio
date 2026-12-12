@@ -29,7 +29,6 @@
     <section class="hero-section">
       <h1>Projects and Learning Artifacts</h1>
       <p class="subtitle">A collection of projects, practice exercises, and learning experiences</p>
-      <p>These projects represent my progress in programming and web development, from basic Java exercises to my current Python application. Each experience has helped me practice problem-solving, understand programming concepts, and become more confident working with technology.</p>
     </section>
 
     <section id="current-project" class="project-group">
@@ -49,78 +48,7 @@
       </div>
     </section>
 
-    <section id="java-projects" class="project-group">
-      <h2>Java Programming Projects</h2>
-      <div class="cards-grid">
-        <article class="card">
-          <h3>Menu-Driven Calculator</h3>
-          <p class="artifact-meta">Java | Console program | Menu, input, arithmetic</p>
-          <figure>
-              <img src="assets/images/java-calculator.png" alt="Menu Calculator" width="800" height="450">
-              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
-          </figure>
-          <p>A basic calculator program that uses a menu to let users select an arithmetic operation. This exercise gave me practice with user input, conditional statements, and organizing program flow.</p>
-          <p><strong>What I worked on:</strong> Created a menu using Scanner, switch statements, and a do-while loop to handle user choices and calculations.</p>
-          <p><strong>What I learned:</strong> Learned how to use loops, conditional statements, and user input to create an interactive Java program.</p>
-        </article>
-        <article class="card">
-          <h3>Reverse Floyd's Triangle</h3>
-          <p class="artifact-meta">Java | Console program | Nested loops, number patterns</p>
-          <pre class="source-code-scroll" tabindex="0" aria-label="Scrollable Java source code for Reversed Floyd's Triangle"><code>import java.util.Scanner;
-            public class ReversedFloydsTriangle {
-                public static void main(String[] args) {
-                    Scanner input = new Scanner(System.in);
-
-                    System.out.print("Enter number of rows: ");
-                    int rows = input.nextInt();
-
-                    int number = rows * (rows + 1) / 2;
-
-                    System.out.println("\nReversed Floyd's Triangle:");
-
-                    for (int i = rows; i &gt;= 1; i--) {
-                        for (int j = 1; j &lt;= i; j++) {
-                            System.out.print(number + " ");
-                            number--;
-                        }
-                        System.out.println();
-                    }
-
-                    input.close();
-                }
-          }</code></pre>
-          <p>A programming exercise that displays a reversed Floyd's Triangle pattern. It helped me understand how nested loops control rows, columns, and the sequence of displayed numbers.</p>
-          <p><strong>What I worked on:</strong> Developed a Java console program that displays a reversed Floyd's Triangle using user input and nested loops.</p>
-          <p><strong>What I learned:</strong> Improved my understanding of nested loops, arithmetic operations, decrement operators, and pattern generation in Java.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="web-projects" class="project-group">
-      <h2>Web Development Exercises</h2>
-      <div class="cards-grid">
-        <article class="card">
-          <h3>Music Playlist Website</h3>
-          <p class="artifact-meta">HTML and CSS | Work immersion exercise | Cards, page layout</p>
-          <figure>
-              <img src="assets/images/music-playlist-web.jpg" alt="Music Playlist Website" width="800" height="450">
-              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
-          </figure>
-          <p>A simple website that presents a music playlist using card-based layouts. This exercise gave me practice organizing content visually and presenting information in a clear, easy-to-browse format.</p>
-        </article>
-        <article class="card">
-          <h3>Government Certificates Navigation Website</h3>
-          <p class="artifact-meta">HTML and CSS | Work immersion exercise | Navigation, links</p>
-          <figure>
-              <img src="assets/images/certificate-web.jpg" alt="Government Certificate Navigation Website" width="800" height="450">
-              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
-          </figure>
-          <p>A simple website with a navigation system for accessing information about government certificates. This activity helped me practice structuring pages and organizing links so visitors can find information more easily.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="course-artifacts" class="project-group">
+        <section id="course-artifacts" class="project-group">
       <h2>Computing Concepts and Course Activities</h2>
       <p>Alongside my personal projects, I continue to study foundational computing topics such as algorithms, data representation, and cybersecurity. The following materials can be used to document course activities when supported by my own completed work and evidence.</p>
       <div class="cards-grid">
@@ -192,6 +120,84 @@ END</code></pre>
           <p>A billing algorithm based on the Nabua Municipal Water District tariff rules provided in my coursework.</p>
           <p><strong>What I worked on:</strong> Formulated a step-by-step billing algorithm that accepts water consumption and senior-citizen status, applies the correct consumption tier, calculates the discount when applicable, and displays the final bill.</p>
           <p><strong>What I learned:</strong> Improved my understanding of nested selection, tiered calculations, variables, and how to translate billing rules into standard pseudocode.</p>
+        </article>
+      </div>
+    </section>
+           <article class="card">
+          <h3>Networking</h3>
+          <p class="artifact-meta">Networking and Security | Command Prompt | Skills: basic commands (ipconfig, ping, nslookup, tracert)</p>
+          <figure><img src="assets/images/networking-security.png" alt="Simple Network Tests using Command Prompt" width="900" height="440"><figcaption>Output of ipconfig, ping, nslookup, and tracert run on my own computer. My hardware address is hidden. Click to view full size.</figcaption></figure>
+          <p><strong>What I worked on:</strong>  I ran four commands in Command Prompt to inspect my network: ipconfig for my adapter settings, ping google.com to test the connection, nslookup google.com to see DNS in action, and tracert google.com to follow the route to Google.</p>
+          <p><strong>What I learned:</strong> The 4 commands that I ran tells me something: ipconfig tells me if my device is connected to the network, ping tells me if the destination network is reachable and how fast it would reach it, nslookup tells me how the domain google.com becomes an address, and tracert tells me the path my data takes to reach the destination.</p>
+        </article>
+
+    <section id="java-projects" class="project-group">
+      <h2>Java Programming Projects</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Menu-Driven Calculator</h3>
+          <p class="artifact-meta">Java | Console program | Menu, input, arithmetic</p>
+          <figure>
+              <img src="assets/images/java-calculator.png" alt="Menu Calculator" width="800" height="450">
+              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
+          </figure>
+          <p>A basic calculator program that uses a menu to let users select an arithmetic operation. This exercise gave me practice with user input, conditional statements, and organizing program flow.</p>
+          <p><strong>What I worked on:</strong> Created a menu using Scanner, switch statements, and a do-while loop to handle user choices and calculations.</p>
+          <p><strong>What I learned:</strong> Learned how to use loops, conditional statements, and user input to create an interactive Java program.</p>
+        </article>
+        <article class="card">
+          <h3>Reverse Floyd's Triangle</h3>
+          <p class="artifact-meta">Java | Console program | Nested loops, number patterns</p>
+          <pre class="source-code-scroll" tabindex="0" aria-label="Scrollable Java source code for Reversed Floyd's Triangle"><code>import java.util.Scanner;
+            public class ReversedFloydsTriangle {
+                public static void main(String[] args) {
+                    Scanner input = new Scanner(System.in);
+
+                    System.out.print("Enter number of rows: ");
+                    int rows = input.nextInt();
+
+                    int number = rows * (rows + 1) / 2;
+
+                    System.out.println("\nReversed Floyd's Triangle:");
+
+                    for (int i = rows; i &gt;= 1; i--) {
+                        for (int j = 1; j &lt;= i; j++) {
+                            System.out.print(number + " ");
+                            number--;
+                        }
+                        System.out.println();
+                    }
+
+                    input.close();
+                }
+          }</code></pre>
+          <p>A programming exercise that displays a reversed Floyd's Triangle pattern. It helped me understand how nested loops control rows, columns, and the sequence of displayed numbers.</p>
+          <p><strong>What I worked on:</strong> Developed a Java console program that displays a reversed Floyd's Triangle using user input and nested loops.</p>
+          <p><strong>What I learned:</strong> Improved my understanding of nested loops, arithmetic operations, decrement operators, and pattern generation in Java.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="web-projects" class="project-group">
+      <h2>Web Development Exercises</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Music Playlist Website</h3>
+          <p class="artifact-meta">HTML and CSS | Work immersion exercise | Cards, page layout</p>
+          <figure>
+              <img src="assets/images/music-playlist-web.jpg" alt="Music Playlist Website" width="800" height="450">
+              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
+          </figure>
+          <p>A simple website that presents a music playlist using card-based layouts. This exercise gave me practice organizing content visually and presenting information in a clear, easy-to-browse format.</p>
+        </article>
+        <article class="card">
+          <h3>Government Certificates Navigation Website</h3>
+          <p class="artifact-meta">HTML and CSS | Work immersion exercise | Navigation, links</p>
+          <figure>
+              <img src="assets/images/certificate-web.jpg" alt="Government Certificate Navigation Website" width="800" height="450">
+              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
+          </figure>
+          <p>A simple website with a navigation system for accessing information about government certificates. This activity helped me practice structuring pages and organizing links so visitors can find information more easily.</p>
         </article>
       </div>
     </section>
