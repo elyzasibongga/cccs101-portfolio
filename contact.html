@@ -13,23 +13,49 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
-    <div class="logo"><a href="index.html">Portfolio</a></div>
-    <nav class="main-nav" aria-label="Main navigation"><ul class="nav-links"><li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="projects.html">Projects</a></li>
-<li><a href="domains.html">Domains</a></li>
-<li><a href="reflections.html">Reflections</a></li>
-<li><a href="contact.html" class="active" aria-current="page">Contact</a></li></ul></nav>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="domains.html">Domains</a></li>
+        <li><a href="reflections.html">Reflections</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
   </header>
   <main id="main-content" class="container">
 
-    <section class="hero-section"><h1>Get in Touch</h1><p class="subtitle">Connect with me about my projects and learning journey</p><p>I welcome opportunities to connect, share ideas, and learn from others who are interested in technology and software development.</p></section>
-    <section class="quick-facts">
-      <h2>Contact Information</h2>
-      <p>I am open to connecting with fellow students, developers, and people who are interested in technology and software development.</p>
-      <p><strong>Email:</strong> <a href="mailto:elsibongga@my.cspc.edu.ph">elsibongga@my.cspc.edu.ph</a></p>
-      <p><strong>GitHub:</strong> <a href="https://github.com/elyzasibongga" target="_blank" rel="noopener noreferrer">github.com/elyzasibongga</a></p>
+    <section class="hero-section">
+      <h1>Get in Touch</h1>
+      <p class="subtitle">Connect with me about my projects and learning journey</p>
+      <p>I welcome opportunities to connect, share ideas, and learn from others who are interested in technology and software development.</p>
     </section>
+
+    <section class="quick-facts" aria-labelledby="contact-form-heading">
+      <h2 id="contact-form-heading">Send Me a Message</h2>
+      <form>
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="full-name" autocomplete="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+        <button class="btn" type="submit">Submit Message</button>
+      </form>
+    </section>
+
+    <aside class="quick-facts" aria-labelledby="other-contact-heading">
+      <h2 id="other-contact-heading">Other Ways to Connect</h2>
+      <p>Prefer to contact me directly? Send an email to <a href="mailto:elsibongga@my.cspc.edu.ph">elsibongga@my.cspc.edu.ph</a>.</p>
+      <p>You can also view my projects and coding activities on <a href="https://github.com/elyzasibongga" target="_blank" rel="noopener noreferrer">my GitHub profile</a>.</p>
+    </aside>
 
   </main>
   <footer class="site-footer">
