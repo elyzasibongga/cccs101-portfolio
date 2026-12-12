@@ -19,6 +19,40 @@
   } else {
     revealItems.forEach(item => item.classList.add("is-visible"));
   }
+
+  // Keep navigation accessible: hide it on downward scroll and reveal it
+  // as soon as the visitor scrolls upward (Facebook-style behavior).
+  const siteHeader = document.querySelector(".site-header");
+  if (siteHeader && !reduceMotion) {
+    let previousScrollY = window.scrollY;
+    let ticking = false;
+    const scrollThreshold = 6;
+    const topRevealOffset = 80;
+
+    const updateHeaderOnScroll = () => {
+      const currentScrollY = Math.max(0, window.scrollY);
+      const scrollDifference = currentScrollY - previousScrollY;
+
+      if (currentScrollY <= topRevealOffset) {
+        siteHeader.classList.remove("nav-hidden");
+      } else if (scrollDifference > scrollThreshold) {
+        siteHeader.classList.add("nav-hidden");
+      } else if (scrollDifference < -scrollThreshold) {
+        siteHeader.classList.remove("nav-hidden");
+      }
+
+      previousScrollY = currentScrollY;
+      ticking = false;
+    };
+
+    window.addEventListener("scroll", () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateHeaderOnScroll);
+        ticking = true;
+      }
+    }, { passive: true });
+  }
+
   document.querySelectorAll('a[href]').forEach(link => {
     const href = link.getAttribute("href");
     if (!href || href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("tel:") || link.target === "_blank") return;
