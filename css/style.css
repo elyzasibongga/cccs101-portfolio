@@ -331,6 +331,25 @@ code {
     font-family: Consolas, "Courier New", monospace;
 }
 
+/* Scrollable source code shown inside project cards */
+.source-code-heading {
+    margin: 0.5rem 0 0.65rem;
+    color: var(--color-primary);
+    font-size: 1rem;
+}
+
+pre.source-code-scroll {
+    max-height: 280px;
+    overflow: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary) var(--color-tint);
+}
+
+pre.source-code-scroll code {
+    white-space: pre;
+}
+
 /* 17. Accessible Data Table */
 /* The wrapper scrolls sideways on narrow screens, so the page itself never does */
 .table-wrap {
@@ -1321,4 +1340,32 @@ dl.profile-details {
 
 .quick-facts form button.btn[type="submit"]:hover {
     color: #ffffff;
+}
+
+/* Scrollable source material and tall flowcharts in project cards */
+.flowchart-scroll {
+    max-height: 340px;
+    overflow: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary) var(--color-tint);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: #fff;
+    padding: 0.75rem;
+    margin: 0.75rem 0 1rem;
+}
+
+.flowchart-scroll img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.artifact-note {
+    font-size: 0.85rem;
+    color: var(--color-subtle);
+    font-style: italic;
 }
