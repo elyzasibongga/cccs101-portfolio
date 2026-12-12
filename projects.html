@@ -1,147 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Portfolio Components | CCCS 101 Example</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A first-year Computer Science student e-portfolio for CCCS 101.">
+  <title>Projects | CCCS 101 E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<!-- ===== Lesson code starts here ===== -->
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<!-- ===== Lesson code ends here ===== -->
-
-<header class="site-header">
-    <div class="logo">
-        <a href="index.html">CCCS 101 Portfolio</a>
-    </div>
-<!-- ===== Lesson code starts here ===== -->
-<nav class="main-nav" aria-label="Main Navigation">
-    <ul class="nav-links">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="domains.html" class="active" aria-current="page">Domains</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="domains.html">Domains</a></li>
         <li><a href="reflections.html">Reflections</a></li>
         <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
-<!-- ===== Lesson code ends here ===== -->
-</header>
+      </ul>
+    </nav>
+  </header>
+  <main id="main-content" class="container">
 
-<!-- ===== Lesson code starts here ===== -->
-<main id="main-content" class="container">
-<!-- ===== Lesson code ends here ===== -->
     <section class="hero-section">
-        <h1>E-Portfolio Components</h1>
-        <p class="subtitle">Every HTML and CSS example from the e-portfolio lesson on one page</p>
+      <h1>Projects and Learning Artifacts</h1>
+      <p class="subtitle">A collection of projects, practice exercises, and learning experiences</p>
+      <p>These projects represent my progress in programming and web development, from basic Java exercises to my current Python application. Each experience has helped me practice problem-solving, understand programming concepts, and become more confident working with technology.</p>
     </section>
 
-    <section class="project-group">
-        <h2>Artifact Cards</h2>
-        <div class="cards-grid">
-<!-- ===== Lesson code starts here ===== -->
-<article class="card">
-    <h3>Payroll Computation Flowchart</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Flowchart | Skills: sequence, input and output</p>
-    <figure>
-        <img src="assets/images/payroll-flowchart.webp" alt="Flowchart that starts, inputs hours and rate, computes gross pay as hours times rate, subtracts deductions to get net pay, displays net pay, and ends" width="800" height="450">
-        <figcaption>Payroll flowchart drawn with ISO symbols.</figcaption>
-    </figure>
-    <p><strong>What I did:</strong> I turned a part-time worker's payslip into a flowchart, using parallelograms for input and output and rectangles for the gross and net pay computations.</p>
-    <p><strong>What I learned:</strong> Computing net pay before gross pay gives a wrong answer, so the order of steps is part of the logic.</p>
-</article>
-
-<article class="card">
-    <h3>Morning Commute Algorithm</h3>
-    <p class="artifact-meta">Laboratory Exercise 1 | Pseudocode | Skills: selection, decomposition</p>
-    <pre><code>START
-INPUT minutesLeft, cash
-IF minutesLeft &lt; 15 AND cash &gt;= 40 THEN
-    DISPLAY "Ride a tricycle"
-ELSE IF cash &gt;= 15 THEN
-    DISPLAY "Ride a jeepney"
-ELSE
-    DISPLAY "Walk and leave earlier tomorrow"
-END IF
-END</code></pre>
-    <p><strong>What I did:</strong> I wrote pseudocode that chooses how I get to campus, based on the minutes left before class and the cash in my wallet.</p>
-    <p><strong>What I learned:</strong> The order of the conditions matters. If the jeepney check came first, the tricycle branch would never run.</p>
-</article>
-<!-- ===== Lesson code ends here ===== -->
-        </div>
+    <section id="current-project" class="project-group">
+      <h2>Featured Python Project</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Baon and Expenses Tracker</h3>
+          <p class="artifact-meta">Python | Console application | Personal software project</p>
+          <figure>
+              <img src="assets/images/baon-expenses-menu.png" alt="Main Menu of the Application" width="800" height="450">
+              <figcaption>Baon and Expenses Tracker Main Menu</figcaption>
+          </figure>
+          <p>A menu-driven Python application designed to help a student record allowance received and daily expenses. It focuses on organizing transaction records and keeping saved data available after the application is closed.</p>
+          <p><strong>What I worked on:</strong> I developed this project as an opportunity to apply Python fundamentals in a practical application. It helped me work with functions, loops, lists, dictionaries, input validation, and CSV file storage.</p>
+          <p><strong>What I learned:</strong> Building a complete application requires more than writing code that runs. I also need to validate user input, handle errors, organize program functions, and test whether information is saved correctly.</p>
+        </article>
+      </div>
     </section>
 
-    <section class="project-group">
-        <h2>Reflection Block</h2>
-<!-- ===== Lesson code starts here ===== -->
-<article class="reflection">
-    <h3>The Farm Drone Case Study</h3>
-    <p class="artifact-meta">Laboratory Exercise 5 | Ethics case study</p>
-    <p><strong>What happened:</strong> My group analyzed a company whose crop-monitoring drones also filmed backyards and trained face recognition without consent. I mapped the stakeholders and matched each problem to the ACM Code of Ethics.</p>
-    <p><strong>So what:</strong> I first thought the drones were fine because they saved farmers money. The case showed me that a useful system can still cause harm when the people it records are never asked.</p>
-    <p><strong>Now what:</strong> Before I build any app that collects data, I will write down what data it needs, and leave out the rest.</p>
-</article>
-<!-- ===== Lesson code ends here ===== -->
+    <section id="java-projects" class="project-group">
+      <h2>Java Programming Projects</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Menu-Driven Calculator</h3>
+          <p class="artifact-meta">Java | Console program | Menu, input, arithmetic</p>
+          <p>A basic calculator program that uses a menu to let users select an arithmetic operation. This exercise gave me practice with user input, conditional statements, and organizing program flow.</p>
+        </article>
+        <article class="card">
+          <h3>Reverse Floyd's Triangle</h3>
+          <p class="artifact-meta">Java | Console program | Nested loops, number patterns</p>
+          <p>A programming exercise that displays a reversed Floyd's Triangle pattern. It helped me understand how nested loops control rows, columns, and the sequence of displayed numbers.</p>
+        </article>
+        <article class="card">
+          <h3>Palindrome Checker</h3>
+          <p class="artifact-meta">Java | Console program | Strings, conditions</p>
+          <p>A basic program that checks whether an entered word or text reads the same forward and backward. This activity introduced me to string handling and logical comparisons.</p>
+        </article>
+        <article class="card">
+          <h3>Basic GUI Calculator</h3>
+          <p class="artifact-meta">Java / NetBeans | GUI practice | Buttons, events, arithmetic</p>
+          <p>A simple graphical calculator created as part of my Java GUI practice. Working on this activity introduced me to arranging interface components and connecting user actions to program behavior.</p>
+        </article>
+        <article class="card">
+          <h3>Checkbox GUI Practice</h3>
+          <p class="artifact-meta">Java / NetBeans | GUI practice | Components, interaction</p>
+          <p>A basic graphical interface exercise using checkboxes and other GUI components. It helped me explore how interface elements can collect choices and respond to user interaction.</p>
+        </article>
+      </div>
     </section>
 
-    <section class="project-group">
-        <h2>Domain Card and Accessible Table</h2>
-        <div class="cards-grid">
-<!-- ===== Lesson code starts here ===== -->
-<article class="card">
-    <h3>Disaster Risk Reduction: Flood Warnings</h3>
-    <p class="artifact-meta">Field 2 | Environmental computing</p>
-    <p><strong>What computing does:</strong> River level sensors and rain gauges send readings to a server, which compares them with alert thresholds and sends SMS warnings.</p>
-    <p><strong>Why it matters here:</strong> Towns in the Bicol River basin get earlier warnings, so families in low-lying areas can evacuate before the water rises.</p>
-</article>
-<!-- ===== Lesson code ends here ===== -->
-        </div>
-<!-- ===== Lesson code starts here ===== -->
-<div class="table-wrap" tabindex="0" role="region" aria-labelledby="llm-table-caption">
-<table>
-    <caption id="llm-table-caption">One benefit and one risk of Large Language Models</caption>
-    <thead>
-        <tr>
-            <th scope="col">Aspect</th>
-            <th scope="col">Example</th>
-            <th scope="col">What a responsible user does</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <th scope="row">Benefit</th>
-            <td>Explains a hard idea, such as Flexbox axes, in simpler words and with new examples until it makes sense.</td>
-            <td>Uses it as a tutor, then writes the code alone.</td>
-        </tr>
-        <tr>
-            <th scope="row">Risk</th>
-            <td>Hallucination: it can invent facts, sources, or code functions that do not exist.</td>
-            <td>Checks every claim against a trusted source before using it.</td>
-        </tr>
-    </tbody>
-</table>
-</div>
-<!-- ===== Lesson code ends here ===== -->
+    <section id="web-projects" class="project-group">
+      <h2>Web Development Exercises</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Music Playlist Website</h3>
+          <p class="artifact-meta">HTML and CSS | Work immersion exercise | Cards, page layout</p>
+          <p>A simple website that presents a music playlist using card-based layouts. This exercise gave me practice organizing content visually and presenting information in a clear, easy-to-browse format.</p>
+        </article>
+        <article class="card">
+          <h3>Government Certificates Navigation Website</h3>
+          <p class="artifact-meta">HTML and CSS | Work immersion exercise | Navigation, links</p>
+          <p>A simple website with a navigation system for accessing information about government certificates. This activity helped me practice structuring pages and organizing links so visitors can find information more easily.</p>
+        </article>
+        <article class="card">
+          <h3>Personal E-Portfolio</h3>
+          <p class="artifact-meta">HTML and CSS | CCCS 101 | Multi-page responsive website</p>
+          <p>This portfolio brings together my background, projects, learning experiences, and reflections. Creating it gives me an opportunity to practice semantic HTML, CSS styling, responsive layouts, and accessible navigation.</p>
+        </article>
+      </div>
     </section>
 
-<!-- ===== Lesson code starts here ===== -->
-<aside class="quick-facts">
-    <h2>Sources</h2>
-    <ul class="source-list">
-        <li><a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">PAGASA: weather and flood information</a></li>
-        <li><a href="https://doh.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Health</a></li>
-        <li><a href="https://privacy.gov.ph/" target="_blank" rel="noopener noreferrer">National Privacy Commission</a></li>
-        <li><cite>Applied Computing Domains, Emerging Technologies, and Professional Ethics</cite>, CCCS 101 lesson</li>
-    </ul>
-</aside>
-<!-- ===== Lesson code ends here ===== -->
-</main>
-
-<footer class="site-footer">
-    <p>&copy; 2026 Student Name | Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur.</p>
-    <p>Built with Semantic HTML5 and Vanilla CSS. Validated via W3C Standards.</p>
-</footer>
+    <section id="course-artifacts" class="project-group">
+      <h2>Computing Concepts and Course Activities</h2>
+      <p>Alongside my personal projects, I continue to study foundational computing topics such as algorithms, data representation, networking, and cybersecurity. The following materials can be used to document course activities when supported by my own completed work and evidence.</p>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Algorithm and Flowchart Practice</h3>
+          <p class="artifact-meta">Computational thinking | Sequence, input, process, output</p>
+          <figure><img src="assets/images/payroll-flowchart.svg" alt="Payroll flowchart showing input, gross pay calculation, deductions, and net pay output" width="900" height="520"><figcaption>Example flowchart used to study the order of steps in a process.</figcaption></figure>
+          <p><strong>Learning focus:</strong> Understand how a problem can be broken into ordered steps and represented using a flowchart or pseudocode.</p>
+        </article>
+        <article class="card">
+          <h3>Base Conversion</h3>
+          <p class="artifact-meta">Number systems | Binary, octal, hexadecimal</p>
+          <figure><img src="assets/images/base-conversion.svg" alt="Diagram showing decimal 93 converted to binary 1011101 and checked by reconstructing decimal 93" width="900" height="300"><figcaption>Illustration of decimal-to-binary conversion and verification.</figcaption></figure>
+          <p><strong>Learning focus:</strong> Understand how numbers are represented in different number systems and how conversions can be checked.</p>
+        </article>
+        <article class="card">
+          <h3>Networking and DNS</h3>
+          <p class="artifact-meta">Networking fundamentals | Domain names, IP addresses</p>
+          <figure><img src="assets/images/dns-network-diagram.svg" alt="Conceptual diagram connecting a client device, DNS resolver, and web server" width="900" height="440"><figcaption>Conceptual view of how DNS helps locate online services.</figcaption></figure>
+          <p><strong>Learning focus:</strong> Understand how domain names are resolved so users can access websites without memorizing IP addresses.</p>
+        </article>
+        <article class="card">
+          <h3>Cybersecurity Awareness</h3>
+          <p class="artifact-meta">Cybersecurity | Phishing, verification, digital safety</p>
+          <p>Topics I am learning include checking suspicious sender addresses, recognizing misleading messages, and being careful with links or requests for personal information.</p>
+          <p><strong>Learning focus:</strong> Develop safer habits when communicating, browsing, and handling information online.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Elyza Sibongga | Camarines Sur Polytechnic Colleges</p>
+    <p>Built with semantic HTML5 and one external CSS stylesheet.</p>
+  </footer>
+  <script src="js/site.js" defer></script>
 </body>
 </html>
