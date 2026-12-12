@@ -66,7 +66,7 @@
         <article class="card">
           <h3>Reverse Floyd's Triangle</h3>
           <p class="artifact-meta">Java | Console program | Nested loops, number patterns</p>
-                    <pre class="source-code-scroll" tabindex="0" aria-label="Scrollable Java source code for Reversed Floyd's Triangle"><code>import java.util.Scanner;
+          <pre class="source-code-scroll" tabindex="0" aria-label="Scrollable Java source code for Reversed Floyd's Triangle"><code>import java.util.Scanner;
             public class ReversedFloydsTriangle {
                 public static void main(String[] args) {
                     Scanner input = new Scanner(System.in);
@@ -102,48 +102,96 @@
         <article class="card">
           <h3>Music Playlist Website</h3>
           <p class="artifact-meta">HTML and CSS | Work immersion exercise | Cards, page layout</p>
+          <figure>
+              <img src="assets/images/music-playlist-web.jpg" alt="Music Playlist Website" width="800" height="450">
+              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
+          </figure>
           <p>A simple website that presents a music playlist using card-based layouts. This exercise gave me practice organizing content visually and presenting information in a clear, easy-to-browse format.</p>
         </article>
         <article class="card">
           <h3>Government Certificates Navigation Website</h3>
           <p class="artifact-meta">HTML and CSS | Work immersion exercise | Navigation, links</p>
+          <figure>
+              <img src="assets/images/certificate-web.jpg" alt="Government Certificate Navigation Website" width="800" height="450">
+              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
+          </figure>
           <p>A simple website with a navigation system for accessing information about government certificates. This activity helped me practice structuring pages and organizing links so visitors can find information more easily.</p>
-        </article>
-        <article class="card">
-          <h3>Personal E-Portfolio</h3>
-          <p class="artifact-meta">HTML and CSS | CCCS 101 | Multi-page responsive website</p>
-          <p>This portfolio brings together my background, projects, learning experiences, and reflections. Creating it gives me an opportunity to practice semantic HTML, CSS styling, responsive layouts, and accessible navigation.</p>
         </article>
       </div>
     </section>
 
     <section id="course-artifacts" class="project-group">
       <h2>Computing Concepts and Course Activities</h2>
-      <p>Alongside my personal projects, I continue to study foundational computing topics such as algorithms, data representation, networking, and cybersecurity. The following materials can be used to document course activities when supported by my own completed work and evidence.</p>
+      <p>Alongside my personal projects, I continue to study foundational computing topics such as algorithms, data representation, and cybersecurity. The following materials can be used to document course activities when supported by my own completed work and evidence.</p>
       <div class="cards-grid">
         <article class="card">
-          <h3>Algorithm and Flowchart Practice</h3>
-          <p class="artifact-meta">Computational thinking | Sequence, input, process, output</p>
-          <figure><img src="assets/images/payroll-flowchart.svg" alt="Payroll flowchart showing input, gross pay calculation, deductions, and net pay output" width="900" height="520"><figcaption>Example flowchart used to study the order of steps in a process.</figcaption></figure>
-          <p><strong>Learning focus:</strong> Understand how a problem can be broken into ordered steps and represented using a flowchart or pseudocode.</p>
+          <h3>Bicol River Flood Alert Flowchart</h3>
+          <p class="artifact-meta">Computational thinking | Loops, decisions, monitoring logic</p>
+          <div class="flowchart-scroll" tabindex="0" role="region" aria-label="Scrollable Bicol River flood alert flowchart">
+            <img src="assets/images/bicol-river-flood-flowchart.png" alt="Flowchart for the Bicol River flood alert system, showing twelve hourly readings, water-level decisions, flood statuses, and final summary." width="810" height="1470">
+          </div>
+          <p><strong>What I worked on:</strong> Created a flowchart for a flood-monitoring process that checks twelve hourly water-level readings, updates the peak level, calculates the rise rate, classifies flood conditions, and summarizes the results.</p>
+          <p><strong>What I learned:</strong> Practiced using loops, decision-making, counters, and accumulators to represent a process with repeated readings and several possible outcomes.</p>
         </article>
         <article class="card">
-          <h3>Base Conversion</h3>
-          <p class="artifact-meta">Number systems | Binary, octal, hexadecimal</p>
-          <figure><img src="assets/images/base-conversion.svg" alt="Diagram showing decimal 93 converted to binary 1011101 and checked by reconstructing decimal 93" width="900" height="300"><figcaption>Illustration of decimal-to-binary conversion and verification.</figcaption></figure>
-          <p><strong>Learning focus:</strong> Understand how numbers are represented in different number systems and how conversions can be checked.</p>
-        </article>
-        <article class="card">
-          <h3>Networking and DNS</h3>
-          <p class="artifact-meta">Networking fundamentals | Domain names, IP addresses</p>
-          <figure><img src="assets/images/dns-network-diagram.svg" alt="Conceptual diagram connecting a client device, DNS resolver, and web server" width="900" height="440"><figcaption>Conceptual view of how DNS helps locate online services.</figcaption></figure>
-          <p><strong>Learning focus:</strong> Understand how domain names are resolved so users can access websites without memorizing IP addresses.</p>
-        </article>
-        <article class="card">
-          <h3>Cybersecurity Awareness</h3>
-          <p class="artifact-meta">Cybersecurity | Phishing, verification, digital safety</p>
-          <p>Topics I am learning include checking suspicious sender addresses, recognizing misleading messages, and being careful with links or requests for personal information.</p>
-          <p><strong>Learning focus:</strong> Develop safer habits when communicating, browsing, and handling information online.</p>
+          <h3>Municipal Smart Water Tariff Billing System</h3>
+          <p class="artifact-meta">Pseudocode | Conditional statements | Tiered calculations</p>
+          <pre class="source-code-scroll" tabindex="0" aria-label="Scrollable pseudocode for the Municipal Smart Water Tariff Billing System"><code>ALGORITHM CalculateWaterBill
+BEGIN
+    SET base_fee &lt;- 120.00
+    SET surcharge &lt;- 35.00
+    SET tier1_charge &lt;- 0.00
+    SET tier2_charge &lt;- 0.00
+    SET tier3_charge &lt;- 0.00
+
+    PROMPT "Enter water consumption in cubic meters: "
+    INPUT consumption
+
+    PROMPT "Is the customer a senior citizen (TRUE/FALSE)? "
+    INPUT is_senior
+
+    IF consumption &lt;= 10 THEN
+        SET tier1_charge &lt;- 0.00
+        SET tier2_charge &lt;- 0.00
+        SET tier3_charge &lt;- 0.00
+
+    ELSE IF consumption &lt;= 20 THEN
+        SET tier1_charge &lt;- (consumption - 10) * 18.50
+
+    ELSE IF consumption &lt;= 35 THEN
+        SET tier1_charge &lt;- 10 * 18.50
+        SET tier2_charge &lt;- (consumption - 20) * 24.00
+
+    ELSE
+        SET tier1_charge &lt;- 10 * 18.50
+        SET tier2_charge &lt;- 15 * 24.00
+        SET tier3_charge &lt;- (consumption - 35) * 32.00
+    ENDIF
+
+    SET consumption_bill &lt;- base_fee + tier1_charge
+                              + tier2_charge + tier3_charge
+
+    IF is_senior == TRUE THEN
+        SET discount_amount &lt;- consumption_bill * 0.05
+    ELSE
+        SET discount_amount &lt;- 0.00
+    ENDIF
+
+    SET final_bill &lt;- consumption_bill - discount_amount
+                       + surcharge
+
+    DISPLAY "BASE FEE: PHP ", base_fee
+    DISPLAY "TIER 1 CHARGE: PHP ", tier1_charge
+    DISPLAY "TIER 2 CHARGE: PHP ", tier2_charge
+    DISPLAY "TIER 3 CHARGE: PHP ", tier3_charge
+    DISPLAY "CONSUMPTION BILL: PHP ", consumption_bill
+    DISPLAY "SENIOR CITIZEN DISCOUNT: PHP ", discount_amount
+    DISPLAY "SURCHARGE: PHP ", surcharge
+    DISPLAY "FINAL BILL: PHP ", final_bill
+END</code></pre>
+          <p>A billing algorithm based on the Nabua Municipal Water District tariff rules provided in my coursework.</p>
+          <p><strong>What I worked on:</strong> Formulated a step-by-step billing algorithm that accepts water consumption and senior-citizen status, applies the correct consumption tier, calculates the discount when applicable, and displays the final bill.</p>
+          <p><strong>What I learned:</strong> Improved my understanding of nested selection, tiered calculations, variables, and how to translate billing rules into standard pseudocode.</p>
         </article>
       </div>
     </section>
