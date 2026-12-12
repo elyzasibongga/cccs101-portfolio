@@ -1223,3 +1223,102 @@ body {
     transition: none;
   }
 }
+
+
+/* About page cards: match the portfolio's white and purple card palette. */
+.about-info-section .about-section-heading {
+  color: #281344;
+  font-family: 'Archivo Black', sans-serif;
+  font-size: clamp(1.65rem, 3vw, 2rem);
+  font-weight: 400;
+  margin: 0 0 1.5rem;
+  padding: 0 0 .65rem;
+  border-bottom: 2px solid #7950c8;
+}
+.about-details-card,
+.about-skills-card {
+  overflow: hidden;
+  background: linear-gradient(145deg, #fff 0%, #fbf7ff 62%, #f1e7ff 100%);
+  border: 1px solid #d9c5f3;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(35, 15, 62, .08);
+}
+dl.profile-details {
+  display: grid;
+  grid-template-columns: minmax(170px, 36%) minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+}
+.about-details-card .profile-details dt,
+.about-details-card .profile-details dd {
+  display: flex;
+  align-items: flex-start;
+  min-width: 0;
+  margin: 0;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid #e6dcf2;
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+.about-details-card .profile-details dt {
+  color: #51277f;
+  background: linear-gradient(120deg, #eee1ff 0%, #dbc6f7 100%);
+  font-family: 'Archivo', sans-serif;
+  font-weight: 800;
+}
+.about-details-card .profile-details dd {
+  color: #665779;
+  background: rgba(255, 255, 255, .72);
+}
+.about-details-card .profile-details dt:last-of-type,
+.about-details-card .profile-details dd:last-of-type {
+  border-bottom: 0;
+}
+.about-skills-card {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.about-skills-card .skills-list {
+  display: grid;
+  gap: .8rem;
+  margin: 0;
+  padding: 1.2rem 0;
+  list-style: none;
+}
+.about-skills-card .skills-list li {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  color: #665779;
+  background: linear-gradient(145deg, #fff 0%, #fbf7ff 62%, #f1e7ff 100%);
+  border: 1px solid #e6dcf2;
+  border-left: 5px solid #7950c8;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+@media (max-width: 600px) {
+  dl.profile-details {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .about-details-card .profile-details dt {
+    padding-bottom: .25rem;
+    border-bottom: 0;
+  }
+  .about-details-card .profile-details dd {
+    padding-top: .25rem;
+  }
+  .about-details-card .profile-details dt:last-of-type {
+    border-bottom: 0;
+  }
+}
+
+/* Contact Form Submit Button Font Color */
+.quick-facts form button.btn[type="submit"] {
+    color: #ffffff;
+}
+
+.quick-facts form button.btn[type="submit"]:hover {
+    color: #ffffff;
+}
