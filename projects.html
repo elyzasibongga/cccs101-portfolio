@@ -1,70 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A first-year Computer Science student e-portfolio for CCCS 101.">
-  <title>Projects | CCCS 101 E-Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Archivo+Black&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="A first-year Computer Science student e-portfolio for CCCS 101." name="description"/>
+<title>Projects | CCCS 101 E-Portfolio</title>
+<link href="css/style.css" rel="stylesheet"/>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header">
-    <nav class="main-nav" aria-label="Main navigation">
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
-        <li><a href="domains.html">Domains</a></li>
-        <li><a href="reflections.html">Reflections</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main id="main-content" class="container">
-
-    <section class="hero-section">
-      <h1>Projects and Learning Artifacts</h1>
-      <p class="subtitle">A collection of projects, practice exercises, and learning experiences</p>
-    </section>
-
-    <section id="current-project" class="project-group">
-      <h2>Featured Python Project</h2>
-      <div class="cards-grid">
-        <article class="card">
-          <h3>Baon and Expenses Tracker</h3>
-          <p class="artifact-meta">Python | Console application | Personal software project</p>
-          <figure>
-              <img src="assets/images/baon-expenses-menu.png" alt="Main Menu of the Application" width="800" height="450">
-              <figcaption>Baon and Expenses Tracker Main Menu</figcaption>
-          </figure>
-          <p>A menu-driven Python application designed to help a student record allowance received and daily expenses. It focuses on organizing transaction records and keeping saved data available after the application is closed.</p>
-          <p><strong>What I worked on:</strong> I developed this project as an opportunity to apply Python fundamentals in a practical application. It helped me work with functions, loops, lists, dictionaries, input validation, and CSV file storage.</p>
-          <p><strong>What I learned:</strong> Building a complete application requires more than writing code that runs. I also need to validate user input, handle errors, organize program functions, and test whether information is saved correctly.</p>
-        </article>
-      </div>
-    </section>
-
-        <section id="course-artifacts" class="project-group">
-      <h2>Computing Concepts and Course Activities</h2>
-      <p>Alongside my personal projects, I continue to study foundational computing topics such as algorithms, data representation, and cybersecurity. The following materials can be used to document course activities when supported by my own completed work and evidence.</p>
-      <div class="cards-grid">
-        <article class="card">
-          <h3>Bicol River Flood Alert Flowchart</h3>
-          <p class="artifact-meta">Computational thinking | Loops, decisions, monitoring logic</p>
-          <div class="flowchart-scroll" tabindex="0" role="region" aria-label="Scrollable Bicol River flood alert flowchart">
-            <img src="assets/images/bicol-river-flood-flowchart.png" alt="Flowchart for the Bicol River flood alert system, showing twelve hourly readings, water-level decisions, flood statuses, and final summary." width="810" height="1470">
-          </div>
-          <p><strong>What I worked on:</strong> Created a flowchart for a flood-monitoring process that checks twelve hourly water-level readings, updates the peak level, calculates the rise rate, classifies flood conditions, and summarizes the results.</p>
-          <p><strong>What I learned:</strong> Practiced using loops, decision-making, counters, and accumulators to represent a process with repeated readings and several possible outcomes.</p>
-        </article>
-        <article class="card">
-          <h3>Municipal Smart Water Tariff Billing System</h3>
-          <p class="artifact-meta">Pseudocode | Conditional statements | Tiered calculations</p>
-          <pre class="source-code-scroll" tabindex="0" aria-label="Scrollable pseudocode for the Municipal Smart Water Tariff Billing System"><code>ALGORITHM CalculateWaterBill
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<div aria-label="My Portfolio" class="availability-pill"><span aria-hidden="true" class="status-dot"></span><span>My Portfolio</span></div>
+<nav aria-label="Main navigation" class="main-nav">
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a aria-current="page" class="active" href="projects.html">Projects</a></li>
+<li><a href="domains.html">Domains</a></li>
+<li><a href="reflections.html">Reflections</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<a class="email-pill" href="mailto:elsibongga@my.cspc.edu.ph">
+<span aria-hidden="true" class="email-icon">✉</span>
+<span>elsibongga@my.cspc.edu.ph</span>
+</a>
+</header>
+<main class="container" id="main-content">
+<section class="hero-section">
+<h1>Projects and Learning Artifacts</h1>
+<p class="subtitle">My works showing how I apply programming, computational thinking, networking, and web development skills.</p>
+</section><section class="project-group" id="computational-thinking"><h2>Computational Thinking</h2><div class="cards-grid"><article class="card">
+<h3>Bicol River Flood Alert Flowchart</h3>
+<p class="artifact-meta">Computational thinking | Loops, decisions, monitoring logic</p>
+<figure aria-label="Scrollable Bicol River Flood Alert Flowchart evidence" class="artifact-figure" role="region" tabindex="0">
+<img alt="Flowchart for a Bicol River flood alert process, showing twelve hourly readings, water-level decisions, flood statuses, and a final summary." height="1697" loading="lazy" src="assets/images/bicol-river-flood-flowchart.png" width="1200"/>
+<figcaption>The flowchart maps repeated river-level readings to decision points and a flood-status summary.</figcaption></figure>
+<p><strong>What I worked on:</strong> Created a flowchart for a flood-monitoring process that checks twelve hourly water-level readings, updates the peak level, calculates the rise rate, classifies flood conditions, and summarizes the results.</p>
+<p><strong>What I learned:</strong> Practiced using loops, decision-making, counters, and accumulators to represent a process with repeated readings and several possible outcomes.</p>
+</article><article class="card">
+<h3>Municipal Smart Water Tariff Billing System</h3>
+<p class="artifact-meta">Pseudocode | Conditional statements | Tiered calculations</p>
+<figure><pre aria-label="Scrollable pseudocode for the Municipal Smart Water Tariff Billing System" class="source-code-scroll" tabindex="0"><code>ALGORITHM CalculateWaterBill
 BEGIN
     SET base_fee &lt;- 120.00
     SET surcharge &lt;- 35.00
@@ -116,39 +93,14 @@ BEGIN
     DISPLAY "SENIOR CITIZEN DISCOUNT: PHP ", discount_amount
     DISPLAY "SURCHARGE: PHP ", surcharge
     DISPLAY "FINAL BILL: PHP ", final_bill
-END</code></pre>
-          <p>A billing algorithm based on the Nabua Municipal Water District tariff rules provided in my coursework.</p>
-          <p><strong>What I worked on:</strong> Formulated a step-by-step billing algorithm that accepts water consumption and senior-citizen status, applies the correct consumption tier, calculates the discount when applicable, and displays the final bill.</p>
-          <p><strong>What I learned:</strong> Improved my understanding of nested selection, tiered calculations, variables, and how to translate billing rules into standard pseudocode.</p>
-        </article>
-      </div>
-    </section>
-           <article class="card">
-          <h3>Networking</h3>
-          <p class="artifact-meta">Networking and Security | Command Prompt | Skills: basic commands (ipconfig, ping, nslookup, tracert)</p>
-          <figure><img src="assets/images/networking-security.png" alt="Simple Network Tests using Command Prompt" width="900" height="440"><figcaption>Output of ipconfig, ping, nslookup, and tracert run on my own computer. My hardware address is hidden. Click to view full size.</figcaption></figure>
-          <p><strong>What I worked on:</strong>  I ran four commands in Command Prompt to inspect my network: ipconfig for my adapter settings, ping google.com to test the connection, nslookup google.com to see DNS in action, and tracert google.com to follow the route to Google.</p>
-          <p><strong>What I learned:</strong> The 4 commands that I ran tells me something: ipconfig tells me if my device is connected to the network, ping tells me if the destination network is reachable and how fast it would reach it, nslookup tells me how the domain google.com becomes an address, and tracert tells me the path my data takes to reach the destination.</p>
-        </article>
-
-    <section id="java-projects" class="project-group">
-      <h2>Java Programming Projects</h2>
-      <div class="cards-grid">
-        <article class="card">
-          <h3>Menu-Driven Calculator</h3>
-          <p class="artifact-meta">Java | Console program | Menu, input, arithmetic</p>
-          <figure>
-              <img src="assets/images/java-calculator.png" alt="Menu Calculator" width="800" height="450">
-              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
-          </figure>
-          <p>A basic calculator program that uses a menu to let users select an arithmetic operation. This exercise gave me practice with user input, conditional statements, and organizing program flow.</p>
-          <p><strong>What I worked on:</strong> Created a menu using Scanner, switch statements, and a do-while loop to handle user choices and calculations.</p>
-          <p><strong>What I learned:</strong> Learned how to use loops, conditional statements, and user input to create an interactive Java program.</p>
-        </article>
-        <article class="card">
-          <h3>Reverse Floyd's Triangle</h3>
-          <p class="artifact-meta">Java | Console program | Nested loops, number patterns</p>
-          <pre class="source-code-scroll" tabindex="0" aria-label="Scrollable Java source code for Reversed Floyd's Triangle"><code>import java.util.Scanner;
+END</code></pre><figcaption>Source code or pseudocode used to demonstrate the program logic.</figcaption></figure>
+<p>A billing algorithm based on the Nabua Municipal Water District tariff rules provided in my coursework.</p>
+<p><strong>What I worked on:</strong> Formulated a step-by-step billing algorithm that accepts water consumption and senior-citizen status, applies the correct consumption tier, calculates the discount when applicable, and displays the final bill.</p>
+<p><strong>What I learned:</strong> Improved my understanding of nested selection, tiered calculations, variables, and how to translate billing rules into standard pseudocode.</p>
+</article><article class="card">
+<h3>Reverse Floyd's Triangle</h3>
+<p class="artifact-meta">Java | Console program | Nested loops, number patterns</p>
+<figure><pre aria-label="Scrollable Java source code for Reversed Floyd's Triangle" class="source-code-scroll" tabindex="0"><code>import java.util.Scanner;
             public class ReversedFloydsTriangle {
                 public static void main(String[] args) {
                     Scanner input = new Scanner(System.in);
@@ -170,42 +122,52 @@ END</code></pre>
 
                     input.close();
                 }
-          }</code></pre>
-          <p>A programming exercise that displays a reversed Floyd's Triangle pattern. It helped me understand how nested loops control rows, columns, and the sequence of displayed numbers.</p>
-          <p><strong>What I worked on:</strong> Developed a Java console program that displays a reversed Floyd's Triangle using user input and nested loops.</p>
-          <p><strong>What I learned:</strong> Improved my understanding of nested loops, arithmetic operations, decrement operators, and pattern generation in Java.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="web-projects" class="project-group">
-      <h2>Web Development Exercises</h2>
-      <div class="cards-grid">
-        <article class="card">
-          <h3>Music Playlist Website</h3>
-          <p class="artifact-meta">HTML and CSS | Work immersion exercise | Cards, page layout</p>
-          <figure>
-              <img src="assets/images/music-playlist-web.jpg" alt="Music Playlist Website" width="800" height="450">
-              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
-          </figure>
-          <p>A simple website that presents a music playlist using card-based layouts. This exercise gave me practice organizing content visually and presenting information in a clear, easy-to-browse format.</p>
-        </article>
-        <article class="card">
-          <h3>Government Certificates Navigation Website</h3>
-          <p class="artifact-meta">HTML and CSS | Work immersion exercise | Navigation, links</p>
-          <figure>
-              <img src="assets/images/certificate-web.jpg" alt="Government Certificate Navigation Website" width="800" height="450">
-              <figcaption>Menu-Driven Calculator Main Menu</figcaption>
-          </figure>
-          <p>A simple website with a navigation system for accessing information about government certificates. This activity helped me practice structuring pages and organizing links so visitors can find information more easily.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <p>&copy; 2026 Elyza Faye Sibongga | Camarines Sur Polytechnic Colleges</p>
-    <p>Built with semantic HTML5 and one external CSS stylesheet.</p>
-  </footer>
-  <script src="js/site.js" defer></script>
+          }</code></pre><figcaption>Source code or pseudocode used to demonstrate the program logic.</figcaption></figure>
+<p>A programming exercise that displays a reversed Floyd's Triangle pattern. It helped me understand how nested loops control rows, columns, and the sequence of displayed numbers.</p>
+<p><strong>What I worked on:</strong> Developed a Java console program that displays a reversed Floyd's Triangle using user input and nested loops.</p>
+<p><strong>What I learned:</strong> Improved my understanding of nested loops, arithmetic operations, decrement operators, and pattern generation in Java.</p>
+</article></div></section><section class="project-group" id="systems-cli"><h2>Systems and Command-Line Work</h2><div class="cards-grid"><article class="card">
+<h3>Baon and Expenses Tracker</h3>
+<p class="artifact-meta">Python | Console application | Functions, input validation, CSV file storage</p>
+<figure>
+<img alt="Screenshot of the Baon and Expenses Tracker main menu with options for recording allowance and expenses." height="279" loading="lazy" src="assets/images/baon-expenses-menu.png" width="800"/>
+<figcaption>Baon and Expenses Tracker main menu showing the available tracking options.</figcaption>
+</figure>
+<p>A menu-driven Python application designed to help a student record allowance received and daily expenses. It focuses on organizing transaction records and keeping saved data available after the application is closed.</p>
+<p><strong>What I worked on:</strong> I developed this project as an opportunity to apply Python fundamentals in a practical application. It helped me work with functions, loops, lists, dictionaries, input validation, and CSV file storage.</p>
+<p><strong>What I learned:</strong> Building a complete application requires more than writing code that runs. I also need to validate user input, handle errors, organize program functions, and test whether information is saved correctly.</p>
+</article><article class="card">
+<h3>Menu-Driven Calculator</h3>
+<p class="artifact-meta">Java | Console program | Menu, input, arithmetic</p>
+<figure>
+<img alt="Screenshot of the Java menu-driven calculator showing the available arithmetic operations." height="800" loading="lazy" src="assets/images/java-calculator.png" width="1200"/>
+<figcaption>Menu-Driven Calculator console interface.</figcaption>
+</figure>
+<p>A basic calculator program that uses a menu to let users select an arithmetic operation. This exercise gave me practice with user input, conditional statements, and organizing program flow.</p>
+<p><strong>What I worked on:</strong> Created a menu using Scanner, switch statements, and a do-while loop to handle user choices and calculations.</p>
+<p><strong>What I learned:</strong> Learned how to use loops, conditional statements, and user input to create an interactive Java program.</p>
+</article></div></section><section class="project-group" id="networking-security"><h2>Networking and Security</h2><div class="cards-grid"><article class="card"><h3>Testing Network Connectivity with ping</h3><p class="artifact-meta">Networking | Command Prompt | Connectivity testing</p><figure class="artifact-evidence"><ul><li>Ran ping google.com from Command Prompt.</li><li>The captured test reported four packets sent, four received, and zero packet loss.</li></ul><figcaption>Summary of the ping results shown in my network-command practice screenshot.</figcaption></figure><p><strong>What I worked on:</strong> Used the ping command to check whether a remote destination responded and to observe the reported round-trip times.</p><p><strong>What I learned:</strong> Learned how packet loss and response time provide basic clues about network reachability and connection quality.</p></article><article class="card"><h3>Checking DNS and Network Routes</h3><p class="artifact-meta">Networking | Command Prompt | DNS lookup and route tracing</p><figure class="artifact-evidence"><ul><li>Used nslookup google.com to view the DNS response for a domain name.</li><li>Used tracert google.com to display the route toward the destination; the captured trace completed.</li></ul><figcaption>Summary of the DNS lookup and route-tracing commands visible in my network-command practice screenshot.</figcaption></figure><p><strong>What I worked on:</strong> Practiced using nslookup to inspect name resolution and tracert to examine the route taken toward a destination.</p><p><strong>What I learned:</strong> Understood the difference between resolving a domain name and tracing the network path, and why both commands help with troubleshooting.</p></article></div></section><section class="project-group" id="web-development"><h2>Web Development</h2><div class="cards-grid"><article class="card">
+<h3>Music Playlist Website</h3>
+<p class="artifact-meta">HTML and CSS | Work immersion exercise | Cards, page layout</p>
+<figure>
+<img alt="Screenshot of a music playlist website with song cards arranged in a page layout." height="900" loading="lazy" src="assets/images/music-playlist-web.jpg" width="1200"/>
+<figcaption>Music playlist page showing its card-based content layout.</figcaption>
+</figure>
+<p>A simple website that presents a music playlist using card-based layouts. This exercise gave me practice organizing content visually and presenting information in a clear, easy-to-browse format.</p>
+<p><strong>What I worked on:</strong> Created a playlist page that organizes music entries into a card-based layout and presents the content in a consistent visual structure.</p><p><strong>What I learned:</strong> Practiced arranging related content with HTML structure and CSS layout so visitors can browse the page more easily.</p></article><article class="card">
+<h3>Government Certificates Navigation Website</h3>
+<p class="artifact-meta">HTML and CSS | Work immersion exercise | Navigation, links</p>
+<figure>
+<img alt="Screenshot of a government certificates website showing its navigation and information layout." height="900" loading="lazy" src="assets/images/certificate-web.jpg" width="1200"/>
+<figcaption>Government certificates website showing the navigation structure.</figcaption>
+</figure>
+<p>A simple website with a navigation system for accessing information about government certificates. This activity helped me practice structuring pages and organizing links so visitors can find information more easily.</p>
+<p><strong>What I worked on:</strong> Built a website navigation structure that groups information about government certificates and provides links to the relevant sections.</p><p><strong>What I learned:</strong> Learned that clear labels and organized navigation help visitors locate information without having to guess where a link leads.</p></article></div></section>
+</main>
+<footer class="site-footer">
+<p>© 2026 Elyza Faye Sibongga | Camarines Sur Polytechnic Colleges</p>
+<p>Built with semantic HTML5 and one external CSS stylesheet.</p>
+</footer>
+<script defer="" src="js/site.js"></script>
 </body>
 </html>
