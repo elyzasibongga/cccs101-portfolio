@@ -1,33 +1,19 @@
 /* CCCS 101 E-Portfolio | Design tokens */
 :root {
-  --color-primary: #245b57;
-  --color-primary-hover: #194541;
-  --color-dark: #172b2a;
-  --color-text: #243b39;
-  --color-muted: #49615e;
-  --color-subtle: #5d7470;
-  --color-border: #d6e2df;
+  --color-primary: #7950c8;
+  --color-primary-hover: #6138ad;
+  --color-dark: #24163b;
+  --color-text: #35264b;
+  --color-muted: #665779;
+  --color-subtle: #6b5a7d;
+  --color-border: #e6dcf2;
   --color-surface: #ffffff;
-  --color-page: #f5f8f7;
-  --color-tint: #e8f1ef;
-  --color-focus: #b45309;
-  --radius: 12px;
+  --color-page: #f8f5fc;
+  --color-tint: #f0e9fa;
+  --color-focus: #6840b5;
+  --radius: 18px;
   --content-width: 1100px;
 }
-/* ========================================================================
-   CCCS 101: Introduction to Computing
-   Lesson      : Web Development Fundamentals: Tools, HTML5 Semantics, and CSS Layouts
-   Section     : 11. Hands-on Laboratory Exercise 4: Constructing a Multi-Page Semantic Website
-   File        : css/lab4-base.css
-   Description : A copy of the Laboratory Exercise 4 stylesheet. eportfolio-
-                 additions.css loads after it and adds the e-portfolio rules.
-   ======================================================================== */
-
-/* ==========================================================================
-   CCCS 101: CORE DESIGN SYSTEM & STYLESHEET
-   Author: Tiffany Lyn O. Pandes, MSc.
-   ========================================================================== */
-
 /* 1. Universal Box-Sizing & Margin Reset */
 *, *::before, *::after {
     box-sizing: border-box;
@@ -214,47 +200,8 @@ body {
         flex: 1 1 100%;
     }
 }
-/* ========================================================================
-   CCCS 101: Introduction to Computing
-   Lesson      : Web E-Portfolio Development, Quality Assurance, and Project Defense
-   Section     : 6. Design Polish: CSS Custom Properties and Visual Consistency
-                 7. Accessibility Audit: Testing Against WCAG 2.2
-                 3. Curating Artifacts: Selection, Preparation, and the Artifact Card
-                 5. Domain Exploration Pages: Applied Fields, Emerging Technology, and Local Needs
-                 4. Writing Reflective Narratives
-                 6. Design Polish: CSS Custom Properties and Visual Consistency
-   File        : css/eportfolio-additions.css
-   Description : Every CSS block from the e-portfolio lesson, in section
-                 order (0, then 13 to 19). Load it after lab4-base.css. In
-                 your own site these rules go at the end of css/style.css.
-   ======================================================================== */
 
-/* 0. Design Tokens: name each color and size once, then reuse it with var() */
-:root {
-    --color-primary: #1e3a8a;
-    --color-primary-hover: #1e40af;
-    --color-dark: #0f172a;
-    --color-text: #1e293b;
-    --color-muted: #475569;
-    --color-subtle: #64748b;
-    --color-border: #e2e8f0;
-    --color-surface: #ffffff;
-    --color-page: #f8fafc;
-    --color-tint: #eff6ff;
-    --color-focus: #93c5fd;
-    --radius: 8px;
-}
-
-/* Token example from the lesson: the logo color now comes from var(--color-primary) */
-.logo a {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--color-primary);
-    text-decoration: none;
-}
-
-/* Demo helper (not a lesson block): responsive images, as in section 9 of a finished
-   Lab 4 stylesheet. Without it the flowchart image would overflow its card. */
+/* Keep profile and artifact images responsive within their containers. */
 img {
     max-width: 100%;
     height: auto;
@@ -451,28 +398,9 @@ a { overflow-wrap: anywhere; }
 }
 
 
-/* ==========================================================================
-   PURPLE EDITION — visual refresh, typography, and motion
-   ========================================================================== */
-:root {
-  --color-primary: #7950c8;
-  --color-primary-hover: #6138ad;
-  --color-dark: #24163b;
-  --color-text: #35264b;
-  --color-muted: #665779;
-  --color-subtle: #806f93;
-  --color-border: #e6dcf2;
-  --color-surface: #ffffff;
-  --color-page: #f8f5fc;
-  --color-tint: #f0e9fa;
-  --color-focus: #b99af0;
-  --radius: 18px;
-  --content-width: 1100px;
-}
-
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Archivo Black', sans-serif;
   color: var(--color-text);
   background:
     radial-gradient(ellipse at 8% 0%, rgba(190, 160, 235, .20), transparent 34rem),
@@ -669,7 +597,7 @@ input:focus, textarea:focus {
   box-shadow: 0 0 0 4px rgba(155,120,212,.17);
 }
 .site-footer {
-  color: #d9cce9;
+  color: #ffffff;
   background: linear-gradient(115deg, #25163d, #39245a);
   padding: 2.2rem 1.5rem;
 }
@@ -723,9 +651,9 @@ body {
   color: #fff;
   background: linear-gradient(120deg,
     #4f287f 0%,
-    #7040ad 38%,
-    #9469d0 72%,
-    #b18be5 100%);
+    #5d3294 38%,
+    #66399e 72%,
+    #7040ad 100%);
   border-color: rgba(255,255,255,.35);
   box-shadow: 0 22px 55px rgba(77, 39, 125, .24);
 }
@@ -866,7 +794,7 @@ h3, .card h3, .reflection h3 {
   font-size: .42em;
   font-weight: 700;
   letter-spacing: -.02em;
-  color: #7950c8;
+  color: var(--color-primary);
 }
 .about-greeting .greeting-name { display: block; }
 .profile-avatar {
@@ -1252,7 +1180,7 @@ body {
   font-weight: 400;
   margin: 0 0 1.5rem;
   padding: 0 0 .65rem;
-  border-bottom: 2px solid #7950c8;
+  border-bottom: 2px solid var(--color-primary);
 }
 .about-details-card,
 .about-skills-card {
@@ -1312,7 +1240,7 @@ dl.profile-details {
   color: #665779;
   background: linear-gradient(145deg, #fff 0%, #fbf7ff 62%, #f1e7ff 100%);
   border: 1px solid #e6dcf2;
-  border-left: 5px solid #7950c8;
+  border-left: 5px solid var(--color-primary);
   border-radius: 10px;
   font-size: 1.05rem;
   line-height: 1.5;
@@ -1368,4 +1296,40 @@ dl.profile-details {
     font-size: 0.85rem;
     color: var(--color-subtle);
     font-style: italic;
+}
+
+/* Consistent display typography: Archivo Black on every heading */
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.project-group > h2,
+.about-section-heading,
+.logo a {
+  font-family: 'Archivo Black', sans-serif;
+  font-weight: 400;
+}
+
+
+/* FINAL HEADING OVERRIDE: keep every page heading consistent with the home page.
+   This comes last so earlier component rules cannot override the font. */
+h1, h2, h3, h4, h5, h6,
+.section-title, .project-group > h2,
+.card h3, .reflection h3,
+.about-section-heading, .about-greeting,
+.about-greeting .greeting-name,
+.logo a {
+  font-family: "Archivo Black", Impact, Haettenschweiler, "Arial Black", sans-serif !important;
+  font-weight: 400 !important;
+  font-style: normal !important;
+}
+
+
+/* FINAL DISPLAY FONT: bold built-in system font, no external font downloads. */
+h1, h2, h3, h4, h5, h6,
+.section-title, .project-group > h2, .card h3, .reflection h3,
+.about-section-heading, .about-greeting, .about-greeting .greeting-intro,
+.about-greeting .greeting-name, .logo a {
+  font-family: "Arial Black", "Arial", sans-serif !important;
+  font-weight: 900 !important;
+  font-style: normal !important;
+  -webkit-text-stroke: 0.25px currentColor;
 }
